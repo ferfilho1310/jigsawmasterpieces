@@ -31,10 +31,7 @@ art("girl_pearl", "masterpieces", "Johannes Vermeer", "c. 1665", "Moça com Brin
     "Não é o retrato de uma pessoa real: é uma 'tronie', estudo de rosto com roupa exótica. Fica no Mauritshuis, em Haia.",
     "It is not a portrait of a real person but a 'tronie', a study of a face in exotic dress. It hangs in the Mauritshuis in The Hague.",
     ["1665_Girl_with_a_Pearl_Earring.jpg", "Meisje_met_de_parel.jpg"])
-art("birth_venus", "masterpieces", "Sandro Botticelli", "c. 1484–1486", "O Nascimento de Vênus", "The Birth of Venus",
-    "A deusa chega à praia sobre uma concha, soprada pelo vento Zéfiro. O quadro está na Galeria Uffizi, em Florença.",
-    "The goddess reaches the shore on a scallop shell, blown by the west wind Zephyr. It hangs in the Uffizi Gallery in Florence.",
-    ["Sandro_Botticelli_-_La_nascita_di_Venere_-_Google_Art_Project_-_edited.jpg", "Sandro_Botticelli_-_La_nascita_di_Venere_-_Google_Art_Project.jpg"])
+
 art("night_watch", "masterpieces", "Rembrandt", "1642", "A Ronda Noturna", "The Night Watch",
     "Apesar do nome, a cena se passa de dia: o verniz escureceu com os séculos. A tela tem mais de 3,6 m de altura.",
     "Despite the name, the scene takes place in daytime: the varnish darkened over the centuries. The canvas is over 3.6 m tall.",
@@ -154,10 +151,7 @@ art("school_athens", "masterpieces", "Rafael", "1509–1511", "A Escola de Atena
     "É um afresco no Vaticano que reúne filósofos gregos. Acredita-se que Platão, no centro, tenha o rosto de Leonardo da Vinci.",
     "It is a fresco in the Vatican bringing together Greek philosophers. Plato, at the centre, is thought to have Leonardo da Vinci's face.",
     ["\"The_School_of_Athens\"_by_Raffaello_Sanzio_da_Urbino.jpg", "Raffaello_Scuola_di_Atene_numerata.jpg"], search="School of Athens Raphael fresco")
-art("creation_adam", "masterpieces", "Michelangelo", "c. 1512", "A Criação de Adão", "The Creation of Adam",
-    "Faz parte do teto da Capela Sistina, que Michelangelo levou quatro anos para pintar, de 1508 a 1512, em pé sobre andaimes.",
-    "It is part of the Sistine Chapel ceiling, which Michelangelo spent four years painting, from 1508 to 1512, standing on scaffolding.",
-    ["Michelangelo_-_Creation_of_Adam_(cropped).jpg", "Creación_de_Adán_(Miguel_Ángel).jpg"], search="Michelangelo Creation of Adam")
+
 art("tower_babel", "masterpieces", "Pieter Bruegel, o Velho", "1563", "A Torre de Babel", "The Tower of Babel",
     "A torre lembra o Coliseu de Roma, que Bruegel tinha visto em viagem à Itália. Há centenas de pequenos trabalhadores espalhados pela obra.",
     "The tower recalls the Colosseum in Rome, which Bruegel had seen on a trip to Italy. Hundreds of tiny workers are scattered across it.",

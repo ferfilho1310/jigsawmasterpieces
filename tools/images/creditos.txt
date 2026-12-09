@@ -3,7 +3,6 @@
 mona_lisa | Leonardo da Vinci | https://commons.wikimedia.org/wiki/File:Mona_Lisa,_by_Leonardo_da_Vinci,_from_C2RMF_retouched.jpg
 starry_night | Vincent van Gogh | https://commons.wikimedia.org/wiki/File:VanGogh-starry_night_ballance1.jpg
 girl_pearl | Johannes Vermeer | https://commons.wikimedia.org/wiki/File:1665_Girl_with_a_Pearl_Earring.jpg
-birth_venus | Sandro Botticelli | https://commons.wikimedia.org/wiki/File:Sandro_Botticelli_-_La_nascita_di_Venere_-_Google_Art_Project_-_edited.jpg
 night_watch | Rembrandt | https://commons.wikimedia.org/wiki/File:The_Night_Watch_-_HD.jpg
 the_kiss | Gustav Klimt | https://commons.wikimedia.org/wiki/File:The_Kiss_-_Gustav_Klimt_-_Google_Cultural_Institute.jpg
 the_scream | Edvard Munch | https://commons.wikimedia.org/wiki/File:Edvard_Munch,_1893,_The_Scream,_oil,_tempera_and_pastel_on_cardboard,_91_x_73_cm,_National_Gallery_of_Norway.jpg
@@ -31,7 +30,6 @@ last_supper | Leonardo da Vinci | https://commons.wikimedia.org/wiki/File:Últim
 milkmaid | Johannes Vermeer | https://commons.wikimedia.org/wiki/File:Johannes_Vermeer_-_Het_melkmeisje_-_Google_Art_Project.jpg
 las_meninas | Diego Velázquez | https://commons.wikimedia.org/wiki/File:Las_Meninas,_by_Diego_Velázquez,_from_Prado_in_Google_Earth.jpg
 school_athens | Rafael | https://commons.wikimedia.org/wiki/File:"The_School_of_Athens"_by_Raffaello_Sanzio_da_Urbino.jpg
-creation_adam | Michelangelo | https://commons.wikimedia.org/wiki/File:Michelangelo_-_Creation_of_Adam_(cropped).jpg
 tower_babel | Pieter Bruegel, o Velho | https://commons.wikimedia.org/wiki/File:Pieter_Bruegel_the_Elder_-_The_Tower_of_Babel_(Vienna)_-_Google_Art_Project_-_edited.jpg
 ambassadors | Hans Holbein, o Jovem | https://commons.wikimedia.org/wiki/File:Hans_Holbein_the_Younger_-_The_Ambassadors_-_Google_Art_Project.jpg
 vertumnus | Giuseppe Arcimboldo | https://commons.wikimedia.org/wiki/File:Vertumnus_årstidernas_gud_målad_av_Giuseppe_Arcimboldo_1591_-_Skoklosters_slott_-_91503.jpg

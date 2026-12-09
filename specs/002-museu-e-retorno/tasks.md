@@ -12,6 +12,6 @@
 - [x] T010 Desafio "Encontre o detalhe" com zoom, 3 tentativas, revelar e recompensa
 - [x] T011 Avisos de retorno com WorkManager, canal, ícone, convite antes da permissão e chave nas configurações
 - [x] T012 Strings pt-BR/en e Previews das telas novas
-- [x] T013 Imagens baixadas e conferidas: 75 obras (saíram Castagneto, Árvore da Vida, Rugendas, Kambara e Curiosity)
+- [x] T013 Imagens baixadas e conferidas: 73 obras (saíram Castagneto, Árvore da Vida, Rugendas, Kambara e Curiosity; O Nascimento de Vênus e A Criação de Adão saíram por nudez, para manter a classificação Livre)
 - [x] T014 33 detalhes marcados olhando as imagens (campo `detail` no catálogo)
 - [ ] T015 Compilar no Android Studio, rodar `:core:game:test` e testar no aparelho (incluindo um aviso com o relógio adiantado)

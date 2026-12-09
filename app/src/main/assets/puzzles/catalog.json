@@ -153,40 +153,6 @@
       }
     },
     {
-      "id": "birth_venus",
-      "collection": "masterpieces",
-      "file": "puzzles/birth_venus.jpg",
-      "artist": "Sandro Botticelli",
-      "year": "c. 1484–1486",
-      "title": {
-        "pt": "O Nascimento de Vênus",
-        "en": "The Birth of Venus"
-      },
-      "fact": {
-        "pt": "A deusa chega à praia sobre uma concha, soprada pelo vento Zéfiro. O quadro está na Galeria Uffizi, em Florença.",
-        "en": "The goddess reaches the shore on a scallop shell, blown by the west wind Zephyr. It hangs in the Uffizi Gallery in Florence."
-      },
-      "premium": false,
-      "commons": [
-        "Sandro_Botticelli_-_La_nascita_di_Venere_-_Google_Art_Project_-_edited.jpg",
-        "Sandro_Botticelli_-_La_nascita_di_Venere_-_Google_Art_Project.jpg"
-      ],
-      "search": "The Birth of Venus Sandro Botticelli",
-      "detail": {
-        "x": 0.489,
-        "y": 0.85,
-        "r": 0.05,
-        "question": {
-          "pt": "Onde estão os pés de Vênus?",
-          "en": "Where are Venus's feet?"
-        },
-        "answer": {
-          "pt": "Na borda da concha: ela se equilibra sobre ela enquanto chega à praia.",
-          "en": "On the edge of the shell: she balances on it as she reaches the shore."
-        }
-      }
-    },
-    {
       "id": "night_watch",
       "collection": "masterpieces",
       "file": "puzzles/night_watch.jpg",
@@ -993,40 +959,6 @@
         "Raffaello_Scuola_di_Atene_numerata.jpg"
       ],
       "search": "School of Athens Raphael fresco"
-    },
-    {
-      "id": "creation_adam",
-      "collection": "masterpieces",
-      "file": "puzzles/creation_adam.jpg",
-      "artist": "Michelangelo",
-      "year": "c. 1512",
-      "title": {
-        "pt": "A Criação de Adão",
-        "en": "The Creation of Adam"
-      },
-      "fact": {
-        "pt": "Faz parte do teto da Capela Sistina, que Michelangelo levou quatro anos para pintar, de 1508 a 1512, em pé sobre andaimes.",
-        "en": "It is part of the Sistine Chapel ceiling, which Michelangelo spent four years painting, from 1508 to 1512, standing on scaffolding."
-      },
-      "premium": false,
-      "commons": [
-        "Michelangelo_-_Creation_of_Adam_(cropped).jpg",
-        "Creación_de_Adán_(Miguel_Ángel).jpg"
-      ],
-      "search": "Michelangelo Creation of Adam",
-      "detail": {
-        "x": 0.39,
-        "y": 0.47,
-        "r": 0.08,
-        "question": {
-          "pt": "Onde os dedos quase se tocam?",
-          "en": "Where do the fingers almost touch?"
-        },
-        "answer": {
-          "pt": "Perto do centro: o pequeno espaço entre os dedos de Deus e de Adão é o ponto mais famoso do teto.",
-          "en": "Near the centre: the tiny gap between the fingers of God and Adam is the ceiling's most famous spot."
-        }
-      }
     },
     {
       "id": "tower_babel",
