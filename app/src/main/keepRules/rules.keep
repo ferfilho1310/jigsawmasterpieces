@@ -10,3 +10,11 @@
 #-keepclassmembers class fqcn.of.javascript.interface.for.webview {
 #   public *;
 #}
+# Room/WorkManager: o Room cria o banco por reflexão (WorkDatabase_Impl.<init>()).
+# Com a otimização do app inteiro, o R8 removia esse construtor e o app fechava ao abrir.
+-keep class * extends androidx.room.RoomDatabase { <init>(); }
+-keep class androidx.work.impl.WorkDatabase_Impl { *; }
+-keep class * extends androidx.work.ListenableWorker {
+    public <init>(android.content.Context, androidx.work.WorkerParameters);
+}
+-keep class * implements androidx.startup.Initializer { <init>(); }
