@@ -1,0 +1,22 @@
+# 001 — Tarefas
+
+- [x] T001 Constituição e spec/plan/tasks
+- [x] T002 Gradle: módulo `:core:game`, AdMob + UMP, lifecycle-viewmodel-compose, `buildConfig`, `checkAdMobIds`
+- [x] T003 `GridPlanner` e `PieceCountLevel` (+ testes: ≤10% do nominal, peças quase quadradas)
+- [x] T004 `PuzzleLayout` e `PieceOutline` (+ testes: bordas retas, vizinhos complementares, mesma curva nas arestas)
+- [x] T005 `PuzzleState`, filtro da bandeja, dica, `PlacedCodec` (+ testes)
+- [x] T006 `InterstitialPolicy` e `HintWallet` (+ testes)
+- [x] T007 Catálogo `assets/puzzles/catalog.json` (28 obras, pt/en) e `tools/images/baixar-imagens.ps1`
+- [x] T008 `CatalogRepository` (filtra obras sem imagem, recorte central, miniaturas em cache) e `ProgressStore`
+- [x] T009 Anúncios: `AdsConsent` (UMP), `AdMobInterstitialAds`, `AdMobRewardedAds`, `AdsCoordinator`, `BannerSlot`
+- [x] T010 Galeria com coleções, estrelas e desbloqueio premium por recompensado
+- [x] T011 Escolha de peças (100–500) com status e "Recomeçar"
+- [x] T012 Jogo: recorte das peças, tabuleiro com zoom/pan, bandeja com filtros, arrastar e encaixar, guia, ver obra, dicas
+- [x] T013 Vitória com curiosidade; intersticial só ao sair dela
+- [x] T014 Strings pt-BR/en, tema escuro de museu, ícone adaptativo e ícone 512 da loja
+- [x] T015 Previews de todas as telas (`ui/Previews.kt`)
+- [x] T016 Política de privacidade (`docs/`) e textos da ficha da loja (`store/listing/`)
+- [ ] T017 Rodar `baixar-imagens.ps1` no Windows e conferir as obras que faltarem
+- [ ] T018 Compilar no Android Studio, rodar `:core:game:test` e testar no aparelho
+- [ ] T019 IDs reais do AdMob, keystore e AAB assinado
+- [ ] T020 Screenshots e feature graphic para a Play Console

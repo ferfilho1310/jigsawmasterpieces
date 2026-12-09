@@ -1,0 +1,106 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Quebra-Cabeça: Obras-Primas</string>
+    <string name="launcher_name">Obras-Primas</string>
+    <string name="gallery_title">Obras-Primas</string>
+    <string name="gallery_subtitle">Escolha uma obra para montar</string>
+    <string name="privacy_options">Opções de privacidade</string>
+    <string name="locked_badge">Ver anúncio</string>
+    <string name="unlock_title">Desbloquear esta obra?</string>
+    <string name="unlock_message">Assista a um anúncio curto para liberar “%1$s” para sempre.</string>
+    <string name="watch_ad">Assistir</string>
+    <string name="cancel">Cancelar</string>
+    <string name="ad_unavailable">Nenhum anúncio disponível agora. Tente de novo em instantes.</string>
+    <string name="empty_catalog">Nenhuma obra ainda. Rode tools/images/baixar-imagens.ps1 para baixar as imagens.</string>
+    <string name="choose_pieces">Quantas peças?</string>
+    <string name="level_easy">Fácil</string>
+    <string name="level_medium">Médio</string>
+    <string name="level_hard">Difícil</string>
+    <string name="level_expert">Expert</string>
+    <string name="level_master">Mestre</string>
+    <string name="pieces_count">%1$d peças</string>
+    <string name="status_new">Novo</string>
+    <string name="status_progress">%1$d%%</string>
+    <string name="status_done">Concluído</string>
+    <string name="restart">Recomeçar</string>
+    <string name="back">Voltar</string>
+    <string name="loading_pieces">Cortando as peças…</string>
+    <string name="load_failed">Não foi possível abrir esta imagem.</string>
+    <string name="filter_all">Todas</string>
+    <string name="filter_edges">Bordas</string>
+    <string name="filter_middle">Miolo</string>
+    <string name="progress_count">%1$d/%2$d</string>
+    <string name="tray_tip">Arraste a peça para cima até o tabuleiro · pinça para zoom</string>
+    <string name="hint">Dica</string>
+    <string name="guide">Imagem guia</string>
+    <string name="peek">Segure para ver a obra</string>
+    <string name="hint_ad_title">Acabaram as dicas</string>
+    <string name="hint_ad_message">Assistir a um anúncio curto para ganhar mais %1$d dicas?</string>
+    <string name="victory_title">Obra-prima completa!</string>
+    <string name="victory_did_you_know">Você sabia?</string>
+    <string name="victory_next">Próximo: %1$d peças</string>
+    <string name="victory_gallery">Voltar à galeria</string>
+    <string name="tab_artworks">Obras</string>
+    <string name="tab_museum">Meu Museu</string>
+    <string name="settings_title">Configurações</string>
+    <string name="settings_notifications">Avisos</string>
+    <string name="settings_notifications_hint">Obra do Dia e onde você parou</string>
+    <string name="settings_hint_bank">Dicas guardadas: %1$d</string>
+    <string name="settings_close">Fechar</string>
+    <string name="daily_title">Obra do Dia</string>
+    <string name="daily_play">Jogar</string>
+    <string name="daily_done">Feita hoje</string>
+    <string name="museum_room_complete">Sala completa</string>
+    <string name="museum_room_progress">%1$d de %2$d</string>
+    <string name="museum_frame">Moldura: %1$s</string>
+    <string name="museum_play_more">Montar com mais peças</string>
+    <string name="frame_wood">Madeira</string>
+    <string name="frame_bronze">Bronze</string>
+    <string name="frame_silver">Prata</string>
+    <string name="frame_gold">Ouro</string>
+    <string name="frame_masterpiece">Obra-mestra</string>
+    <string name="victory_new_frame">Nova moldura: %1$s!</string>
+    <string name="victory_room_complete">Sala completa: %1$s</string>
+    <string name="victory_unlocked">Liberada: %1$s</string>
+    <string name="detail_title">Encontre o detalhe</string>
+    <string name="detail_found">Achou!</string>
+    <string name="detail_revealed">Aqui está.</string>
+    <string name="detail_tip">Dê zoom e toque</string>
+    <string name="detail_continue">Continuar</string>
+    <string name="detail_skip">Pular</string>
+    <string name="notif_channel_name">Avisos</string>
+    <string name="notif_channel_description">Obra do Dia e quebra-cabeças pela metade</string>
+    <string name="notif_unfinished">Você parou em %1$d%% de %2$s. Faltam só %3$d peças!</string>
+    <string name="notif_daily">A Obra do Dia chegou: %1$s</string>
+    <string name="notif_generic">Uma nova obra-prima está esperando por você.</string>
+    <string name="notif_invite_title">Quer um lembrete?</string>
+    <string name="notif_invite_message">Posso te avisar quando a Obra do Dia chegar: no máximo uma vez por dia, nunca à noite.</string>
+    <string name="notif_invite_yes">Sim</string>
+    <string name="notif_invite_no">Agora não</string>
+    <plurals name="victory_streak">
+        <item quantity="one">Sequência de %1$d dia</item>
+        <item quantity="other">Sequência de %1$d dias</item>
+    </plurals>
+    <plurals name="hints_earned">
+        <item quantity="one">+%1$d dica guardada</item>
+        <item quantity="other">+%1$d dicas guardadas</item>
+    </plurals>
+    <plurals name="detail_attempts">
+        <item quantity="one">%1$d tentativa</item>
+        <item quantity="other">%1$d tentativas</item>
+    </plurals>
+    <plurals name="streak_days">
+        <item quantity="one">%1$d dia</item>
+        <item quantity="other">%1$d dias</item>
+    </plurals>
+    <plurals name="notif_room">
+        <item quantity="one">Falta %1$d quadro para completar a sala %2$s.</item>
+        <item quantity="other">Faltam %1$d quadros para completar a sala %2$s.</item>
+    </plurals>
+    <plurals name="notif_streak">
+        <item quantity="one">Não perca sua sequência de %1$d dia 🔥</item>
+        <item quantity="other">Não perca sua sequência de %1$d dias 🔥</item>
+    </plurals>
+    <string name="settings_dark_theme">Tema escuro</string>
+    <string name="settings_dark_theme_hint">Mais confortável à noite</string>
+</resources>

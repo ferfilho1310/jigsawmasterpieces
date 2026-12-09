@@ -24,4 +24,5 @@ dependencyResolutionManagement {
 
 rootProject.name = "Jigsaw Masterpieces"
 include(":app")
+include(":core:game")
  

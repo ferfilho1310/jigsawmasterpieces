@@ -1,3 +1,106 @@
+<?xml version="1.0" encoding="utf-8"?>
 <resources>
     <string name="app_name">Jigsaw Masterpieces</string>
+    <string name="launcher_name">Jigsaw Masterpieces</string>
+    <string name="gallery_title">Masterpieces</string>
+    <string name="gallery_subtitle">Choose a work of art to assemble</string>
+    <string name="privacy_options">Privacy options</string>
+    <string name="locked_badge">Watch ad</string>
+    <string name="unlock_title">Unlock this artwork?</string>
+    <string name="unlock_message">Watch a short video ad to unlock “%1$s” forever.</string>
+    <string name="watch_ad">Watch ad</string>
+    <string name="cancel">Cancel</string>
+    <string name="ad_unavailable">No ad available right now. Try again in a moment.</string>
+    <string name="empty_catalog">No artworks yet. Run tools/images/baixar-imagens.ps1 to download the images.</string>
+    <string name="choose_pieces">How many pieces?</string>
+    <string name="level_easy">Easy</string>
+    <string name="level_medium">Medium</string>
+    <string name="level_hard">Hard</string>
+    <string name="level_expert">Expert</string>
+    <string name="level_master">Master</string>
+    <string name="pieces_count">%1$d pieces</string>
+    <string name="status_new">New</string>
+    <string name="status_progress">%1$d%%</string>
+    <string name="status_done">Done</string>
+    <string name="restart">Restart</string>
+    <string name="back">Back</string>
+    <string name="loading_pieces">Cutting the pieces…</string>
+    <string name="load_failed">Could not open this image.</string>
+    <string name="filter_all">All</string>
+    <string name="filter_edges">Edges</string>
+    <string name="filter_middle">Middle</string>
+    <string name="progress_count">%1$d/%2$d</string>
+    <string name="tray_tip">Drag a piece up onto the board · pinch to zoom</string>
+    <string name="hint">Hint</string>
+    <string name="guide">Guide image</string>
+    <string name="peek">Hold to see the artwork</string>
+    <string name="hint_ad_title">Out of hints</string>
+    <string name="hint_ad_message">Watch a short ad to get %1$d more hints?</string>
+    <string name="victory_title">Masterpiece complete!</string>
+    <string name="victory_did_you_know">Did you know?</string>
+    <string name="victory_next">Next: %1$d pieces</string>
+    <string name="victory_gallery">Back to the gallery</string>
+    <string name="tab_artworks">Artworks</string>
+    <string name="tab_museum">My Museum</string>
+    <string name="settings_title">Settings</string>
+    <string name="settings_notifications">Reminders</string>
+    <string name="settings_notifications_hint">Artwork of the Day and where you left off</string>
+    <string name="settings_hint_bank">Saved hints: %1$d</string>
+    <string name="settings_close">Close</string>
+    <string name="daily_title">Artwork of the Day</string>
+    <string name="daily_play">Play</string>
+    <string name="daily_done">Done today</string>
+    <string name="museum_room_complete">Room complete</string>
+    <string name="museum_room_progress">%1$d of %2$d</string>
+    <string name="museum_frame">Frame: %1$s</string>
+    <string name="museum_play_more">Play with more pieces</string>
+    <string name="frame_wood">Wood</string>
+    <string name="frame_bronze">Bronze</string>
+    <string name="frame_silver">Silver</string>
+    <string name="frame_gold">Gold</string>
+    <string name="frame_masterpiece">Masterpiece</string>
+    <string name="victory_new_frame">New frame: %1$s!</string>
+    <string name="victory_room_complete">Room complete: %1$s</string>
+    <string name="victory_unlocked">Unlocked: %1$s</string>
+    <string name="detail_title">Find the detail</string>
+    <string name="detail_found">You found it!</string>
+    <string name="detail_revealed">Here it is.</string>
+    <string name="detail_tip">Zoom in and tap</string>
+    <string name="detail_continue">Continue</string>
+    <string name="detail_skip">Skip</string>
+    <string name="notif_channel_name">Reminders</string>
+    <string name="notif_channel_description">Artwork of the Day and unfinished puzzles</string>
+    <string name="notif_unfinished">You stopped at %1$d%% of %2$s. Only %3$d pieces to go!</string>
+    <string name="notif_daily">The Artwork of the Day is here: %1$s</string>
+    <string name="notif_generic">A new masterpiece is waiting for you.</string>
+    <string name="notif_invite_title">Want a reminder?</string>
+    <string name="notif_invite_message">I can let you know when the Artwork of the Day arrives: at most once a day, never at night.</string>
+    <string name="notif_invite_yes">Yes</string>
+    <string name="notif_invite_no">Not now</string>
+    <plurals name="victory_streak">
+        <item quantity="one">%1$d-day streak</item>
+        <item quantity="other">%1$d-day streak</item>
+    </plurals>
+    <plurals name="hints_earned">
+        <item quantity="one">+%1$d saved hint</item>
+        <item quantity="other">+%1$d saved hints</item>
+    </plurals>
+    <plurals name="detail_attempts">
+        <item quantity="one">%1$d try left</item>
+        <item quantity="other">%1$d tries left</item>
+    </plurals>
+    <plurals name="streak_days">
+        <item quantity="one">%1$d day</item>
+        <item quantity="other">%1$d days</item>
+    </plurals>
+    <plurals name="notif_room">
+        <item quantity="one">Only %1$d artwork left to complete the %2$s room.</item>
+        <item quantity="other">Only %1$d artworks left to complete the %2$s room.</item>
+    </plurals>
+    <plurals name="notif_streak">
+        <item quantity="one">Don\'t lose your %1$d-day streak 🔥</item>
+        <item quantity="other">Don\'t lose your %1$d-day streak 🔥</item>
+    </plurals>
+    <string name="settings_dark_theme">Dark theme</string>
+    <string name="settings_dark_theme_hint">Easier on the eyes at night</string>
 </resources>
