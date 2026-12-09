@@ -180,20 +180,17 @@ fun GameScreen(
     var drag by remember { mutableStateOf<DragState?>(null) }
     var peek by remember { mutableStateOf(false) }
 
-    // A peça flutuante fica acima do dedo para continuar visível.
+    // A peça flutuante fica exatamente sob o dedo: o ponto tocado é o centro da peça e é ele que
+    // decide o encaixe. (Antes ela flutuava acima do dedo e, nas bordas, o dedo batia no limite
+    // da tela antes de a peça chegar ao lugar.)
     val minFloatingCellPx = with(density) { 40.dp.toPx() }
-    val liftGapPx = with(density) { 28.dp.toPx() }
     fun areaSizeF() = Size(areaSize.width.toFloat(), areaSize.height.toFloat())
     fun floatingScale(): Float {
         val b = board ?: return 1f
         val t = transform ?: return 1f
         return max(t.scale(areaSizeF()), minFloatingCellPx / b.cellWidth)
     }
-    fun floatingCenter(state: DragState): Offset {
-        val b = board ?: return state.rootPosition
-        val h = b.cellHeight * floatingScale()
-        return state.rootPosition - Offset(0f, h / 2f + liftGapPx)
-    }
+    fun floatingCenter(state: DragState): Offset = state.rootPosition
 
     fun finishDrag(state: DragState) {
         drag = null
