@@ -8,10 +8,10 @@ plugins {
 // Debug usa sempre os IDs de teste do Google.
 // Preencha os IDs reais abaixo antes de gerar o release (o build release falha com eles vazios).
 // ---------------------------------------------------------------------------
-val admobAppId = ""               // ex.: ca-app-pub-1234567890123456~1234567890
-val admobInterstitialId = ""      // ex.: ca-app-pub-1234567890123456/1234567890
-val admobRewardedId = ""
-val admobBannerId = ""
+val admobAppId = "ca-app-pub-2528240545678093~1587038974"
+val admobInterstitialId = "ca-app-pub-2528240545678093/6396512525"
+val admobRewardedId = "ca-app-pub-2528240545678093/7369140859"
+val admobBannerId = "ca-app-pub-2528240545678093/5317692582"
 
 val testAdmobAppId = "ca-app-pub-3940256099942544~3347511713"
 val testInterstitialId = "ca-app-pub-3940256099942544/1033173712"
