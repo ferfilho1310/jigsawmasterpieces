@@ -28,8 +28,8 @@ android {
         applicationId = "com.games.jigsawmasterpieces"
         minSdk = 24
         targetSdk = 37
-        versionCode = 1
-        versionName = "1.0"
+        versionCode = 2
+        versionName = "1.0.1"
 
         testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
     }
@@ -44,7 +44,9 @@ android {
         release {
             optimization {
                 enable = true
-                packageScope = setOf("androidx.**", "kotlin.**", "kotlinx.**")
+                // Sem packageScope: otimizar só androidx/kotlin quebrava o release. O R8 mexia em
+                // classes do Kotlin (ex.: AbstractList) usadas por bibliotecas fora do escopo
+                // (AdMob/UMP/WorkManager) e o app fechava ao abrir com IllegalAccessError.
             }
             manifestPlaceholders["admobAppId"] = admobAppId
             buildConfigField("String", "ADMOB_INTERSTITIAL_ID", "\"$admobInterstitialId\"")
