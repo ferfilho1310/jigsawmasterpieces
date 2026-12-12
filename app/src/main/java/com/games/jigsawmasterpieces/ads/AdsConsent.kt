@@ -5,6 +5,7 @@ import android.content.Context
 import com.google.android.ump.ConsentInformation
 import com.google.android.ump.ConsentRequestParameters
 import com.google.android.ump.UserMessagingPlatform
+import com.games.jigsawmasterpieces.observability.Diagnostics
 
 /** Consentimento LGPD/GDPR pelo UMP do Google. Tem que rodar antes de inicializar os anúncios. */
 class AdsConsent(context: Context) {
@@ -21,8 +22,17 @@ class AdsConsent(context: Context) {
         info.requestConsentInfoUpdate(
             activity,
             params,
-            { UserMessagingPlatform.loadAndShowConsentFormIfRequired(activity) { onDone() } },
-            { onDone() },
+            {
+                UserMessagingPlatform.loadAndShowConsentFormIfRequired(activity) { formError ->
+                    formError?.let { Diagnostics.log("consent: erro no formulário: ${it.message}") }
+                    Diagnostics.log("consent: canRequestAds=${info.canRequestAds()}")
+                    onDone()
+                }
+            },
+            { error ->
+                Diagnostics.log("consent: não atualizado: ${error.message}")
+                onDone()
+            },
         )
     }
 

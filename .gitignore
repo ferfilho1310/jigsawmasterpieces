@@ -17,3 +17,7 @@ local.properties
 *.jks
 *.keystore
 keystore.properties
+
+# Firebase (fica só no computador; repositório público) e builds de publicação
+app/google-services.json
+/app/release/

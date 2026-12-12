@@ -12,6 +12,7 @@ import com.google.android.gms.ads.interstitial.InterstitialAd
 import com.google.android.gms.ads.interstitial.InterstitialAdLoadCallback
 import com.google.android.gms.ads.rewarded.RewardedAd
 import com.google.android.gms.ads.rewarded.RewardedAdLoadCallback
+import com.games.jigsawmasterpieces.observability.Diagnostics
 
 interface InterstitialAds {
     val isLoaded: Boolean
@@ -45,6 +46,7 @@ class AdMobInterstitialAds(private val context: Context, private val unitId: Str
             }
 
             override fun onAdFailedToLoad(error: LoadAdError) {
+                Diagnostics.log("ads: intersticial não carregou: ${error.code} ${error.message}")
                 ad = null
                 loading = false
             }
@@ -66,6 +68,7 @@ class AdMobInterstitialAds(private val context: Context, private val unitId: Str
             }
 
             override fun onAdFailedToShowFullScreenContent(error: AdError) {
+                Diagnostics.log("ads: intersticial não abriu: ${error.code} ${error.message}")
                 onDone()
                 preload()
             }
@@ -90,6 +93,7 @@ class AdMobRewardedAds(private val context: Context, private val unitId: String)
             }
 
             override fun onAdFailedToLoad(error: LoadAdError) {
+                Diagnostics.log("ads: premiado não carregou: ${error.code} ${error.message}")
                 ad = null
                 loading = false
             }
@@ -112,6 +116,7 @@ class AdMobRewardedAds(private val context: Context, private val unitId: String)
             }
 
             override fun onAdFailedToShowFullScreenContent(error: AdError) {
+                Diagnostics.log("ads: premiado não abriu: ${error.code} ${error.message}")
                 onResult(false)
                 preload()
             }

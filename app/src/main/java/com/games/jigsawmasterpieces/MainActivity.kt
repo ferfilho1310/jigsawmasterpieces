@@ -12,6 +12,7 @@ import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.setValue
 import androidx.compose.runtime.collectAsState
+import com.games.jigsawmasterpieces.observability.FirebaseObservability
 import com.games.jigsawmasterpieces.ui.AdActions
 import com.games.jigsawmasterpieces.ui.JigsawRoot
 import com.games.jigsawmasterpieces.ui.theme.JigsawMasterpiecesTheme
@@ -33,6 +34,7 @@ class MainActivity : ComponentActivity() {
 
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
+        FirebaseObservability.maybeTestCrash(this)
         enableEdgeToEdge()
 
         // 1) se já havia consentimento de uma sessão anterior, inicializa logo

@@ -8,6 +8,10 @@ import com.games.jigsawmasterpieces.ads.AdsCoordinator
 import com.games.jigsawmasterpieces.data.CatalogRepository
 import com.games.jigsawmasterpieces.data.ProgressStore
 import com.games.jigsawmasterpieces.notifications.ReminderScheduler
+import com.games.jigsawmasterpieces.observability.AnalyticsLogger
+import com.games.jigsawmasterpieces.observability.Diagnostics
+import com.games.jigsawmasterpieces.observability.FirebaseObservability
+import com.games.jigsawmasterpieces.observability.NoAnalytics
 import com.google.android.gms.ads.MobileAds
 import kotlinx.coroutines.CoroutineScope
 import kotlinx.coroutines.Dispatchers
@@ -25,13 +29,18 @@ class JigsawApp : Application() {
 
     override fun onCreate() {
         super.onCreate()
-        container = AppContainer(this)
+        val analytics = FirebaseObservability.install(this)
+        container = AppContainer(this, analytics)
         ReminderScheduler.createChannel(this)
     }
 }
 
 /** Injeção de dependências manual. */
-class AppContainer(private val app: Application) {
+class AppContainer(
+    private val app: Application,
+    /** Google Analytics for Firebase com trilha no Crashlytics (NoAnalytics sem google-services.json). */
+    val analytics: AnalyticsLogger = NoAnalytics,
+) {
     val catalog = CatalogRepository(app)
     val progress = ProgressStore(app)
     val consent = AdsConsent(app)
@@ -51,6 +60,7 @@ class AppContainer(private val app: Application) {
     fun initAdsIfAllowed() {
         if (!consent.canRequestAds || !initStarted.compareAndSet(false, true)) return
         scope.launch {
+            Diagnostics.log("ads: MobileAds.initialize")
             withContext(Dispatchers.IO) { MobileAds.initialize(app) {} }
             _adsReady.value = true
             ads.preload()

@@ -3,6 +3,13 @@ plugins {
     alias(libs.plugins.kotlin.compose)
 }
 
+// Firebase (Analytics + Crashlytics): os plugins só entram quando app/google-services.json existe.
+// Sem o arquivo o projeto compila normalmente, sem Firebase (o app usa NoAnalytics/NoCrashReporter).
+if (file("google-services.json").exists()) {
+    apply(plugin = "com.google.gms.google-services")
+    apply(plugin = "com.google.firebase.crashlytics")
+}
+
 // ---------------------------------------------------------------------------
 // AdMob
 // Debug usa sempre os IDs de teste do Google.
@@ -36,12 +43,14 @@ android {
 
     buildTypes {
         debug {
+            manifestPlaceholders["crashlyticsEnabled"] = "false"
             manifestPlaceholders["admobAppId"] = testAdmobAppId
             buildConfigField("String", "ADMOB_INTERSTITIAL_ID", "\"$testInterstitialId\"")
             buildConfigField("String", "ADMOB_REWARDED_ID", "\"$testRewardedId\"")
             buildConfigField("String", "ADMOB_BANNER_ID", "\"$testBannerId\"")
         }
         release {
+            manifestPlaceholders["crashlyticsEnabled"] = "true"
             optimization {
                 enable = true
                 // Sem packageScope: otimizar só androidx/kotlin quebrava o release. O R8 mexia em
@@ -77,6 +86,10 @@ val checkAdMobIds = tasks.register("checkAdMobIds") {
 tasks.matching { it.name == "preReleaseBuild" }.configureEach { dependsOn(checkAdMobIds) }
 
 dependencies {
+    implementation(platform(libs.firebase.bom))
+    implementation(libs.firebase.analytics)
+    implementation(libs.firebase.crashlytics)
+    debugImplementation(libs.leakcanary.android)
     implementation(project(":core:game"))
 
     implementation(platform(libs.androidx.compose.bom))
